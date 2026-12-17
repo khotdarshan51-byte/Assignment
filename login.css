@@ -1,0 +1,147 @@
+*{
+    margin:0%;
+    padding:0%;
+}
+body {
+    background-color: #6A70D7;
+    display:flex;
+    justify-content:center;
+    align-items:center; 
+    height:100vh;
+}
+.box{
+    background-color:white;
+    align-items:center;
+    height:450px;
+    width : 400px;
+    padding:20px;
+    border-radius: 15px;
+}
+h1{
+    text-align:center;
+    font: size 28px;
+    font-weight: bold;
+    line-height:1;
+}
+h2{
+    text-align:center;
+    line-height:2;
+}
+.row{
+    margin-top: 20px;
+}
+.login-form{
+    margin-top: 15px;
+}
+.form-group{
+    margin-bottom: 20px;
+}
+label{
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+input{
+    width: 100%;
+    padding: 0%;
+    border: 1px solid gray;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+button{
+    width: 100%;
+    padding: 10%;
+    background-color: #6A70D7;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+* {
+    margin: 0%;
+    padding: 0%;
+}
+
+body {
+    background-color: #6A70D7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.box {
+    background-color: white;
+    align-items: center;
+    height: 450px;
+    width: 400px;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    line-height: 1;
+}
+
+h2 {
+    text-align: center;
+    line-height: 2;
+}
+
+.row {
+    margin-top: 20px;
+}
+
+.login-form {
+    margin-top: 15px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #6A70D7;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #4d55bd;
+}
+
+.container {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.container a {
+    color: #6A70D7;
+    text-decoration: none;
+}
+
+.container a:hover {
+    text-decoration: underline;
+}
