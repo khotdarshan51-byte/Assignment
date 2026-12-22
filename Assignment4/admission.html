@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admission - Sunbeam</title>
+    <link rel="stylesheet" href="admission.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">SUNBEAM</div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="courses.html">Courses</a>
+            <a href="admission.html">Admission</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.html">Login</a>
+        </nav>
+    </header>
+
+    <section class="banner">
+        <h1>Admission Form</h1>
+        <p>Start Your Learning Journey With Us</p>
+    </section>
+
+    <div class="form-container">
+
+        <h2>Student Admission Form</h2>
+
+        <form action="#" method="post">
+
+            <div class="form-group">
+                <label>Full Name</label>
+                <input type="text" name="name"
+                       placeholder="Enter your full name" required>
+            </div>
+
+            <div class="form-group">
+                <label>Email Address</label>
+                <input type="email" name="email"
+                       placeholder="Enter your email" required>
+            </div>
+
+            <div class="form-group">
+                <label>Mobile Number</label>
+                <input type="tel" name="mobile"
+                       placeholder="Enter mobile number" required>
+            </div>
+
+            <div class="form-group">
+                <label>Date of Birth</label>
+                <input type="date" name="dob" required>
+            </div>
+
+            <div class="form-group">
+                <label>Gender</label>
+                <select name="gender" required>
+                    <option value="">Select Gender</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                    <option>Other</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Select Course</label>
+                <select name="course" required>
+                    <option value="">Select Course</option>
+                    <option>Java Programming</option>
+                    <option>Python Programming</option>
+                    <option>Web Development</option>
+                    <option>Data Science</option>
+                    <option>Database Management</option>
+                    <option>Software Development</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Address</label>
+                <textarea name="address"
+                          placeholder="Enter your address"
+                          required></textarea>
+            </div>
+
+            <button type="submit">Submit Application</button>
+
+        </form>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Sunbeam Institute. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
